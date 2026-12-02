@@ -1,0 +1,15 @@
+Fix MADByteSwap16: the unaligned branch did not swap the bytes.
+diff --git a/MADFileUtils.h b/MADFileUtils.h
+--- a/MADFileUtils.h
++++ b/MADFileUtils.h
+@@ -209,8 +209,8 @@ PPINLINE void MADByteSwap16(void *msg_buf)
+ 		unsigned char *msg_buf_bytes = (unsigned char *)msg_buf;
+ 		unsigned char byte1 = msg_buf_bytes[0];
+ 		unsigned char byte2 = msg_buf_bytes[1];
+-		msg_buf_bytes[0] = byte1;
+-		msg_buf_bytes[1] = byte2;
++		msg_buf_bytes[0] = byte2;
++		msg_buf_bytes[1] = byte1;
+ 		return;
+ 	}
+ 	uint16_t buf = *((uint16_t*)msg_buf);
