@@ -3,6 +3,8 @@
 Converts tracker songs (MOD, XM, S3M, IT, MPTM, MO3, MED, PlayerPRO MADH/MADK and
 the other formats OpenMPT reads) into Logic Pro projects.
 
+note: vibe coded.
+
 Each song becomes a folder next to it:
 
 ```
