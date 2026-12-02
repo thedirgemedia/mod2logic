@@ -1,0 +1,4 @@
+OpenMPT 1.32 (libopenmpt-0.8.9, https://github.com/OpenMPT/openmpt/tree/libopenmpt-0.8.9)
+Only the playback engine (common, soundlib, sounddsp, src) and the bundled
+minimp3 / miniz / stb_vorbis decoders are included, for Mod2Logic.
+License: BSD-3-Clause, see LICENSE.
